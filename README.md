@@ -1,4 +1,4 @@
-# Fix2021 v1.0.0
+# Fix2021 v1.0.0 - made with AI (Antigravity)
 
 Windows desktop application built in Python **using only the standard library** (`tkinter`/`ttk`, `ctypes`, `winreg`, `struct`, `zlib`, `subprocess`), with zero external runtime dependencies.
 
