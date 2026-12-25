@@ -52,3 +52,8 @@ python -m unittest discover -s tests -v
 ```
 
 ## Build a Single Executable with PyInstaller
+```powershell
+pip install pyinstaller
+pyinstaller --onefile --windowed --icon assets/fix2021.ico --name Fix2021 main.py
+```
+
